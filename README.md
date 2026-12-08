@@ -1,2 +1,5 @@
 # JamesPRCodes.github.io
-Extendable Clustering Package for Bioinformatics Java Documentation - BSc Comp Sci, Rhul, Final Year Project
+
+This site is the account level pages repo to display my projects.
+
+Thanks for taking a look around :)
